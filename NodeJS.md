@@ -39,7 +39,7 @@ eg:
 
 ## node-js packages
 A valid node package should contain `package.json` file with following format:
-
+````json
 	{
 	    "name": "hello-npm",
 	    "version": "1.0.0",
@@ -48,7 +48,7 @@ A valid node package should contain `package.json` file with following format:
 	        "jquery": "^3.5.1"
 	    }
 	}
-	
+````
 [npmjs.com](https://www.npmjs.com/) has a collection of publicly available packages. Install packages using:
 
 	npm i <package name>
