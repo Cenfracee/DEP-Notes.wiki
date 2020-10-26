@@ -40,14 +40,14 @@ eg:
 ## node-js packages
 A valid node package should contain `package.json` file with following format:
 ````json
-	{
-	    "name": "hello-npm",
-	    "version": "1.0.0",
-	    "dependencies": {
-	        "bootstrap": "^4.5.3",
-	        "jquery": "^3.5.1"
-	    }
-	}
+{
+    "name": "hello-npm",
+    "version": "1.0.0",
+    "dependencies": {
+        "bootstrap": "^4.5.3",
+        "jquery": "^3.5.1"
+    }
+}
 ````
 [npmjs.com](https://www.npmjs.com/) has a collection of publicly available packages. Install packages using:
 
