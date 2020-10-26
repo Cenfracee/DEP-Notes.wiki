@@ -54,5 +54,10 @@ A valid node package should contain `package.json` file with following format:
 [npmjs.com](https://www.npmjs.com/) has a collection of publicly available packages. Install packages using:
 
 	npm i <package name>
-<br>
+eg:
+
+	npm i bootstrap
+to install a specific(old) version:
+
+	npm i bootstrap@3.3.7
 
