@@ -17,9 +17,10 @@ in the profile file add following lines :
 	export PATH
 	
 and **save**
-
-	source ~/.profile
-	node --version 
+````cmd
+source ~/.profile
+node --version
+````
 should now show:
 
 	v15.0.1
@@ -30,11 +31,12 @@ should now show:
 open a terminal in the working folder,
 this command shows the nodes in the folder and type `npm ls` if a valid package.json exists it should show.
 eg:
-
-	> npm ls
-	hello-npm@1.0.0 /home/sathimantha/DEP/npm-demos/hello-npm
-	├── bootstrap@4.5.3
-	└── jquery@3.5.1
+````cmd
+> npm ls
+hello-npm@1.0.0 /home/sathimantha/DEP/npm-demos/hello-npm
+├── bootstrap@4.5.3
+└── jquery@3.5.1
+````
 
 
 ## node-js packages
