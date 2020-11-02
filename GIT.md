@@ -58,3 +58,33 @@ Compare current with indexing stage
 git diff [[--]file name]
 ```
 
+### Squashing example
+```
+git log --oneline
+
+git reset --soft 04fcbda
+```
+
+
+### Keep and ignore
+#### Keeping needed blank folders
+Make a blank file inside blank directories you want to keep. Conventionally this blank file is named `.gitkeep`
+
+#### ignoring files and folders from git
+Make a file named `.gitignore` and list all the files and folders to ignore. Ex:
+```
+Licence
+settings/manifest.mf
+src/*.log
+lib/
+```
+
+removing from indexing and working directories
+```
+git rm
+```
+
+removing from indexing stage only. ex:
+```
+git rm --cached src/Initializer.java
+```
