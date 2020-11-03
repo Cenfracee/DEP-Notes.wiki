@@ -10,3 +10,5 @@
 - [2020-10-23 git & Android Navigation.mkv](https://drive.google.com/file/d/1K6SfD1VKwROeC2EYIS2LeC_c69-RpB84/view?usp=sharing)
 - [2020-10-26 git & intro to NodeJS.mkv](https://drive.google.com/file/d/16MgM-nk7O0Poh6s8F0P5HQuVanAd0SkR/view?usp=sharing)
 - [2020-10-29 HTML-CSS.mkv](https://drive.google.com/file/d/1OKy-j0mKO7cRTDMx0mdIajbGPnnhEsEi/view?usp=sharing)
+- [2020-11-02 git & html-css layout.mkv](https://drive.google.com/file/d/1hLhAuDdEplnnRNdWhNTpP9LIH_acC8QT/view?usp=sharing)
+- [2020-11-03 html-css layouts.mkv](https://drive.google.com/file/d/17JcdDveGUNRSJz2Sf69rmAjkg5LvFBmd/view?usp=sharing)
