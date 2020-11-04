@@ -12,3 +12,4 @@
 - [2020-10-29 HTML-CSS.mkv](https://drive.google.com/file/d/1OKy-j0mKO7cRTDMx0mdIajbGPnnhEsEi/view?usp=sharing)
 - [2020-11-02 git & html-css layout.mkv](https://drive.google.com/file/d/1hLhAuDdEplnnRNdWhNTpP9LIH_acC8QT/view?usp=sharing)
 - [2020-11-03 html-css layouts.mkv](https://drive.google.com/file/d/17JcdDveGUNRSJz2Sf69rmAjkg5LvFBmd/view?usp=sharing)
+- [2020-11-04 Alignment github & flex.mkv](https://drive.google.com/file/d/1tdkZKlClvIvfFYslK-IWm5LX_dKr78C1/view?usp=sharing)
