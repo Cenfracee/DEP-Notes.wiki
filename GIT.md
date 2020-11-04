@@ -31,6 +31,7 @@ Status
 ```
 git status
 ```
+Log
 ```
 git log --oneline
 ```
@@ -93,4 +94,12 @@ git rm
 removing from indexing stage only. ex:
 ```
 git rm --cached src/Initializer.java
+```
+
+
+### cloud repositories
+
+checking for remote repositories
+```
+git remote
 ```
