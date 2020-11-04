@@ -31,6 +31,12 @@ Status
 ```
 git status
 ```
+```
+git log --oneline
+```
+```
+git log --online --name-status
+```
 Should show if there are untracked files or if worktree is clean.
 ### Adding and commiting
 Add all
