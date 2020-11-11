@@ -20,7 +20,10 @@ git config --global --add core.editor gedit
 git config --global --list
 ```
 
-
+#### Using credential store
+```
+git config --global --add credential.helper store
+```
 
 ### Common commands
 Initialize new git
